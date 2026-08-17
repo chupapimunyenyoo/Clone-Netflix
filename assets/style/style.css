@@ -364,7 +364,7 @@ nav {
 }
 
 .movie:hover {
-	transform: scale(1..5);
+	transform: scale(1.1);
 }
 
 .movie__content h2{
